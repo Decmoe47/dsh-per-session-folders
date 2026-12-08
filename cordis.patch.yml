@@ -1,0 +1,17 @@
+- insert:
+    - id: session-workspaces
+      name: dsh-per-session-folders
+      config:
+        enabled: true
+        scope: all
+        workspaces: []
+        root: ''
+        parts:
+          - time
+          - title
+        separator: '-'
+        timeFormat: 'YYYY-MM-DDTHH-mm-ss'
+        creation: session
+        maxNameChars: 60
+        syncTitleNumber: true
+        deleteFolderOnSessionDelete: false

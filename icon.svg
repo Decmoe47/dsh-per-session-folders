@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="tile" x1="10" y1="6" x2="55" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B7CF7"/>
+      <stop offset="0.55" stop-color="#3F8BEE"/>
+      <stop offset="1" stop-color="#22C3B4"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="18" y1="20" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCEFFF"/>
+    </linearGradient>
+    <filter id="drop" x="10" y="16" width="46" height="42" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.4" flood-color="#12306E" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#tile)"/>
+  <g opacity="0.34" fill="#FFFFFF">
+    <path d="M14 25.5A5.5 5.5 0 0 1 19.5 20h7.3c1.4 0 2.7.5 3.7 1.5l2.6 2.6h9.4a5.5 5.5 0 0 1 5.5 5.5v3h-34Z"/>
+  </g>
+  <g filter="url(#drop)">
+    <path d="M20 31.5A5.5 5.5 0 0 1 25.5 26h6.9c1.6 0 3.1.7 4.2 1.9l1.9 2.1h5a5.5 5.5 0 0 1 5.5 5.5V45a5 5 0 0 1-5 5H25a5 5 0 0 1-5-5Z" fill="url(#sheet)"/>
+    <path d="M23 39h20" stroke="#9FD7E8" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="23" y="43.6" width="7.4" height="2.6" rx="1.3" fill="#4D6FEA"/>
+    <rect x="32.6" y="43.6" width="4.6" height="2.6" rx="1.3" fill="#33A8C8"/>
+    <rect x="39.4" y="43.6" width="3.6" height="2.6" rx="1.3" fill="#2DBDBF"/>
+  </g>
+  <path d="M44 14h4.5A4.5 4.5 0 0 1 53 18.5V23a4.5 4.5 0 0 1-4.5 4.5H44A4.5 4.5 0 0 1 39.5 23v-4.5A4.5 4.5 0 0 1 44 14Z" fill="#FFFFFF" fill-opacity="0.94"/>
+  <circle cx="43.8" cy="20.7" r="1.5" fill="#5573EA"/>
+  <circle cx="48.6" cy="20.7" r="1.5" fill="#31BFBE"/>
+  <path d="M44.2 27.5 41.4 32h5.6Z" fill="#FFFFFF" fill-opacity="0.94"/>
+</svg>

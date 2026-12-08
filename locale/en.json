@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Per-session working folders",
+    "description": "Give each session its own working folder. Configure naming and creation timing in Settings → Session folders. Before installing, remove hhuapen/dsh-per-session-folder; keep only one, since both control session working directories."
+  }
+}

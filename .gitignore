@@ -1,0 +1,6 @@
+.agents/
+.dsh-project-memory/
+.research/
+node_modules/
+*.tgz
+.dsh-session-workspaces.json
